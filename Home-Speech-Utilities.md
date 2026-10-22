@@ -1,5 +1,3 @@
-# speech_utilities2
-
 Welcome. This is the speech module of the SinfonIA robot stack, built for
 **ROS 2 Jazzy**.
 
@@ -40,7 +38,7 @@ ros2 service call /conversation_node/llm_response \
   speech_msgs2/srv/LLMResponse "{prompt: 'hola, quien eres'}"
 ```
 
-The robot answers as Nova, in Spanish, using a local Ollama model. To run a
+The robot answers as Nova, in Spanish, using a local Ollama model or a cloud model through an api call. To run a
 different robot in English:
 
 ```bash
@@ -80,28 +78,3 @@ means in practice.
 | `speech_utilities2/logic/audio/` | Voice detection, Whisper, WAV writing |
 | `data/` | Robot personas and shared prompt text, plus the Whisper cache |
 | `docs/` | These pages |
-
-## Status
-
-| Component | Works | Robot independent | Conforms to lint |
-| --- | --- | --- | --- |
-| `conversation_node` | Yes | Yes | Yes |
-| `logic/llm` | Yes | Yes, no ROS imports | Yes |
-| `logic/log_bridge` | Yes | Yes | Yes |
-| `logic/audio` | Yes | Mostly | Yes |
-| `microphone_node` | With known defects | No, bound to NAOqi | No |
-| `radio_node` | No, it is a stub | n/a | No |
-
-Every page ends with a "Known gaps" or "Known defects" section. Those are
-deliberate and kept current, so a "no" above always has a written reason
-behind it.
-
-## Conventions
-
-- Source, comments and docstrings are in **English**. Text the robot speaks
-  stays in the robot's own language.
-- Modules under `logic/` never import ROS. The node resolves paths and passes
-  them in, which keeps the logic usable and testable without a workspace.
-- Secrets are referenced by environment variable **name**, never written in
-  source. See [llm_layer](llm_layer.md).
-- Style is enforced by the package's own `test_flake8` and `test_pep257`.
