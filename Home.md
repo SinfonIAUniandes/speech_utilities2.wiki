@@ -14,7 +14,7 @@ running it.
 
 | If you want to... | Go to |
 | --- | --- |
-| Run the LLM node and ask the robot something | [conversation_node](conversation_node) |
+| Run the LLM node and ask the robot something | [conversation_node](Conversation Node) |
 | Change what the robot says it is, or which language it speaks | [system_prompt](system_prompt.md) |
 | Capture audio, transcribe, or record a file | [microphone_node](microphone_node.md) |
 | Understand the code under `logic/llm` | [llm_layer](llm_layer.md) |
