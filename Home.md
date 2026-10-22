@@ -14,14 +14,14 @@ running it.
 
 | If you want to... | Go to |
 | --- | --- |
-| Run the LLM node and ask the robot something | [conversation_node](Conversation Node) |
-| Change what the robot says it is, or which language it speaks | [system_prompt](system_prompt.md) |
-| Capture audio, transcribe, or record a file | [microphone_node](microphone_node.md) |
-| Understand the code under `logic/llm` | [llm_layer](llm_layer.md) |
-| Understand the code under `logic/audio` | [audio_pipeline](audio_pipeline.md) |
-| Work on the radio feature | [radio_node](radio_node.md) |
-| Look up a message or service type | [interfaces](interfaces.md) |
-| Find out where the log output went | [logging](logging.md) |
+| Run the LLM node and ask the robot something | [conversation_node](conversation_node) |
+| Change what the robot says it is, or which language it speaks | [system_prompt](system_prompt) |
+| Capture audio, transcribe, or record a file | [microphone_node](microphone_node) |
+| Understand the code under `logic/llm` | [llm_layer](llm_layer) |
+| Understand the code under `logic/audio` | [audio_pipeline](audio_pipeline) |
+| Work on the radio feature | [radio_node](radio_node) |
+| Look up a message or service type | [interfaces](interface) |
+| Find out where the log output went | [logging](logging) |
 
 ## Sixty second start
 
