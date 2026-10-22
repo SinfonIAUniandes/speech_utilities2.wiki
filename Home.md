@@ -12,13 +12,13 @@ answered by a language model speaking as whichever robot is running it.
 
 Click any card to open that section.
 
-| [<img src="images/conversation.png" width="170">](Conversation-Node) | [<img src="images/prompt.png" width="170">](System-Prompt) | [<img src="images/microphone.png" width="170">](Microphone-Node) | [<img src="images/radio.png" width="170">](Radio-Node) |
+| [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Conversation-Node) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](System-Prompt) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Microphone-Node) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Radio-Node) |
 |:--:|:--:|:--:|:--:|
 | **[Conversation Node](Conversation-Node)**<br>Ask the robot something | **[System Prompt](System-Prompt)**<br>Who the robot is, and in which language | **[Microphone Node](Microphone-Node)**<br>Listen, transcribe, record | **[Radio Node](Radio-Node)**<br>Music and streaming |
 
 ## 🛠️ Code reference
 
-| [<img src="images/llm.png" width="170">](LLM-Layer) | [<img src="images/audio.png" width="170">](Audio-Pipeline) | [<img src="images/interfaces.png" width="170">](Interfaces) | [<img src="images/logging.png" width="170">](Logging) |
+| [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](LLM-Layer) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Audio-Pipeline) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Interfaces) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Logging) |
 |:--:|:--:|:--:|:--:|
 | **[LLM Layer](LLM-Layer)**<br>Client, settings, conversation | **[Audio Pipeline](Audio-Pipeline)**<br>Voice detection, Whisper, WAV | **[Interfaces](Interfaces)**<br>Messages and services | **[Logging](Logging)**<br>Where the output goes |
 
@@ -83,4 +83,4 @@ practice.
 | `speech_utilities2/` | The three nodes |
 | `speech_utilities2/logic/llm/` | Provider client, settings, conversation, prompts |
 | `speech_utilities2/logic/audio/` | Voice detection, Whisper, WAV writing |
-| `data/` | Robot personas and shared prompt text 
+| `data/` | Robot personas and shared prompt text |
