@@ -25,7 +25,7 @@ running it.
 
 ```bash
 cd ~/ros2_ws
-colcon build --packages-select speech_utilities2 --symlink-install
+colcon build
 source install/setup.bash
 
 ros2 run speech_utilities2 conversation_node
