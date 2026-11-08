@@ -3,6 +3,7 @@
 The ROS 2 node that answers one spoken turn per service call. Each turn is
 routed to a response profile, composed from prompt pieces kept in Langfuse,
 and answered with the person's short and long term memory.
+
 ---
 
 ## Portability
