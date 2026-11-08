@@ -4,6 +4,7 @@
 - [Conversation Node](Conversation-Node)
 - [Microphone Node](Microphone-Node)
 - [Radio Node](Radio-Node)
+- [Speech Agent Node](Speech-Agent-Node)
 
 **🛠️ Code**
 - [LLM Layer](LLM-Layer)
