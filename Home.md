@@ -12,9 +12,9 @@ answered by a language model speaking as whichever robot is running it.
 
 Click any card to open that section.
 
-| [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Conversation-Node) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](System-Prompt) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Microphone-Node) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Radio-Node) |
-|:--:|:--:|:--:|:--:|
-| **[Conversation Node](Conversation-Node)**<br>Ask the robot something | **[System Prompt](System-Prompt)**<br>Who the robot is, and in which language | **[Microphone Node](Microphone-Node)**<br>Listen, transcribe, record | **[Radio Node](Radio-Node)**<br>Music and streaming |
+| [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Conversation-Node) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](System-Prompt) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Microphone-Node) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Radio-Node) | [<img src="https://raw.githubusercontent.com/wiki/SinfonIAUniandes/speech_utilities2/images/placeholder.jpg" width="170">](Speech-Agent-Node) |
+|:--:|:--:|:--:|:--:|:--:|
+| **[Conversation Node](Conversation-Node)**<br>Ask the robot something | **[System Prompt](System-Prompt)**<br>Who the robot is, and in which language | **[Microphone Node](Microphone-Node)**<br>Listen, transcribe, record | **[Radio Node](Radio-Node)**<br>Music and streaming | **[Agent Node](Speech-Agent-Node)**<br>Ask the robot something, it answers using its memory |
 
 ## 🛠️ Code reference
 
